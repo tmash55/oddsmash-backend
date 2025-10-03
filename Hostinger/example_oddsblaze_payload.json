@@ -1,0 +1,185 @@
+{
+  "updated_at": 1726602000,
+  "events": {
+    "435df56e-a66f-566f-9de3-8cd317ec7e8d": {
+      "event": {
+        "id": "435df56e-a66f-566f-9de3-8cd317ec7e8d",
+        "home": "BUF",
+        "away": "MIA", 
+        "start": "2025-09-19T00:15:00.000Z",
+        "live": false
+      },
+      "players": {
+        "00-0036322": {
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "team": "MIN",
+          "player_id": "00-0036322",
+          "primary_line": 85.5,
+          "books": {
+            "draftkings": {
+              "over": {
+                "price": -115,
+                "line": 235.5,
+                "links": {
+                  "desktop": "https://sportsbook.draftkings.com/...",
+                  "mobile": "https://mobile.draftkings.com/..."
+                },
+                "sgp": "some-sgp-id"
+              },
+              "under": {
+                "price": -105,
+                "line": 235.5,
+                "links": {
+                  "desktop": "https://sportsbook.draftkings.com/...",
+                  "mobile": "https://mobile.draftkings.com/..."
+                },
+                "sgp": "some-sgp-id"
+              }
+            },
+            "fanduel": {
+              "over": {
+                "price": -105,
+                "line": 236.5,
+                "links": {
+                  "desktop": "https://sportsbook.fanduel.com/...",
+                  "mobile": "https://mobile.fanduel.com/..."
+                },
+                "sgp": null
+              },
+              "under": {
+                "price": -110,
+                "line": 236.5,
+                "links": {
+                  "desktop": "https://sportsbook.fanduel.com/...",
+                  "mobile": "https://mobile.fanduel.com/..."
+                },
+                "sgp": null
+              }
+            },
+            "betmgm": {
+              "over": {
+                "price": -110,
+                "line": 235.5,
+                "links": {
+                  "desktop": "https://sports.betmgm.com/...",
+                  "mobile": "https://mobile.betmgm.com/..."
+                }
+              },
+              "under": {
+                "price": -105,
+                "line": 235.5,
+                "links": {
+                  "desktop": "https://sports.betmgm.com/...", 
+                  "mobile": "https://mobile.betmgm.com/..."
+                }
+              }
+            }
+          },
+          "best": {
+            "over": {
+              "book": "betmgm",
+              "price": -110,
+              "line": 235.5,
+              "links": {
+                "desktop": "https://sports.betmgm.com/...",
+                "mobile": "https://mobile.betmgm.com/..."
+              },
+              "fair_odds": -108,
+              "ev_pct": 1.2,
+              "value_pct": 4.8
+            },
+            "under": {
+              "book": "fanduel",
+              "price": -110,
+              "line": 236.5,
+              "links": {
+                "desktop": "https://sportsbook.fanduel.com/...",
+                "mobile": "https://mobile.fanduel.com/..."
+              },
+              "fair_odds": -112,
+              "ev_pct": 0.8,
+              "value_pct": 2.1
+            }
+          },
+          "metrics": {
+            "over": {
+              "avg_price": -108,
+              "avg_decimal": 1.926,
+              "fair_odds": -108,
+              "ev_pct": 1.2,
+              "best_book": "fanduel",
+              "best_price": -105,
+              "value_pct": 4.8
+            },
+            "under": {
+              "avg_price": -112,
+              "avg_decimal": 1.893,
+              "fair_odds": -112,
+              "ev_pct": 0.8,
+              "best_book": "draftkings",
+              "best_price": -110,
+              "value_pct": 2.1
+            }
+          }
+        },
+        "00-0030565": {
+          "name": "Geno Smith",
+          "position": "QB",
+          "team": "LV",
+          "player_id": "00-0030565",
+          "primary_line": null,
+          "books": {
+            "draftkings": {
+              "yes": {
+                "price": 450,
+                "line": null,
+                "links": {
+                  "desktop": "https://sportsbook.draftkings.com/...",
+                  "mobile": "https://mobile.draftkings.com/..."
+                }
+              }
+            },
+            "fanduel": {
+              "yes": {
+                "price": 900,
+                "line": null,
+                "links": {
+                  "desktop": "https://sportsbook.fanduel.com/...",
+                  "mobile": "https://mobile.fanduel.com/..."
+                }
+              }
+            },
+            "caesars": {
+              "yes": {
+                "price": 675,
+                "line": null,
+                "links": {
+                  "desktop": "https://sportsbook.caesars.com/...",
+                  "mobile": "https://mobile.caesars.com/..."
+                }
+              }
+            }
+          },
+          "best": {
+            "yes": {
+              "book": "fanduel",
+              "price": 900,
+              "line": null,
+              "links": {
+                "desktop": "https://sportsbook.fanduel.com/...",
+                "mobile": "https://mobile.fanduel.com/..."
+              },
+              "fair_odds": 694,
+              "ev_pct": 25.98,
+              "value_pct": 23.5
+            }
+          },
+          "metrics": {
+            "avg_over": 675
+          }
+        }
+      }
+    }
+  }
+}

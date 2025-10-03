@@ -1,0 +1,268 @@
+1. Ja'Marr Chase (CIN) - WR
+2. Saquon Barkley (PHI) - RB
+3. Bijan Robinson (ATL) - RB
+4. Jahmyr Gibbs (DET) - RB
+5. Justin Jefferson (MIN) - WR Ques
+6. CeeDee Lamb (DAL) - WR
+7. Amon-Ra St. Brown (DET) - WR
+8. Derrick Henry (BAL) - RB
+9. Christian McCaffrey (SF) - RB
+10. Puka Nacua (LAR) - WR
+11. Malik Nabers (NYG) - WR Ques
+12. Ashton Jeanty (LV) - RB
+13. Nico Collins (HOU) - WR
+14. De'Von Achane (MIA) - RB Ques
+15. Josh Jacobs (GB) - RB
+16. Brian Thomas (JAX) - WR
+17. Drake London (ATL) - WR
+18. Josh Allen (BUF) - QB
+19. A.J. Brown (PHI) - WR
+20. Brock Bowers (LV) - TE
+21. Lamar Jackson (BAL) - QB Ques
+22. Jonathan Taylor (IND) - RB
+23. Ladd McConkey (LAC) - WR
+24. Bucky Irving (TB) - RB
+25. Kyren Williams (LAR) - RB
+26. Chase Brown (CIN) - RB
+27. Tyreek Hill (MIA) - WR Ques
+28. Trey McBride (ARI) - TE
+29. James Cook (BUF) - RB
+30. Jaxon Smith-Njigba (SEA) - WR
+31. Tee Higgins (CIN) - WR
+32. Jayden Daniels (WAS) - QB
+33. Jalen Hurts (PHI) - QB
+34. Joe Burrow (CIN) - QB
+35. Alvin Kamara (NO) - RB
+36. George Kittle (SF) - TE
+37. Garrett Wilson (NYJ) - WR
+38. Breece Hall (NYJ) - RB
+39. Omarion Hampton (LAC) - RB
+40. Mike Evans (TB) - WR
+41. Marvin Harrison (ARI) - WR
+42. Terry McLaurin (WAS) - WR
+43. Kenneth Walker (SEA) - RB
+44. Davante Adams (LAR) - WR
+45. DK Metcalf (PIT) - WR
+46. Chuba Hubbard (CAR) - RB
+47. Sam LaPorta (DET) - TE
+48. James Conner (ARI) - RB
+49. Patrick Mahomes (KC) - QB
+50. Courtland Sutton (DEN) - WR
+51. DJ Moore (CHI) - WR
+52. TreVeyon Henderson (NE) - RB
+53. David Montgomery (DET) - RB
+54. DeVonta Smith (PHI) - WR
+55. Rashee Rice (KC) - WR Sus
+56. Isiah Pacheco (KC) - RB
+57. Xavier Worthy (KC) - WR
+58. Zay Flowers (BAL) - WR
+59. T.J. Hockenson (MIN) - TE
+60. Travis Kelce (KC) - TE
+61. George Pickens (DAL) - WR
+62. Tetairoa McMillan (CAR) - WR Ques
+63. Jameson Williams (DET) - WR
+64. RJ Harvey (DEN) - RB
+65. Baker Mayfield (TB) - QB
+66. D'Andre Swift (CHI) - RB
+67. Aaron Jones (MIN) - RB
+68. Travis Hunter (JAX) - DB,WR
+69. Jaylen Waddle (MIA) - WR
+70. Tony Pollard (TEN) - RB
+71. Bo Nix (DEN) - QB
+72. Calvin Ridley (TEN) - WR Ques
+73. Mark Andrews (BAL) - TE
+74. Jerry Jeudy (CLE) - WR
+75. Chris Olave (NO) - WR
+76. Evan Engram (DEN) - TE
+77. Kaleb Johnson (PIT) - RB
+78. Deebo Samuel (WAS) - WR
+79. Rome Odunze (CHI) - WR
+80. Joe Mixon (HOU) - RB PUP
+81. David Njoku (CLE) - TE
+82. Tyler Warren (IND) - TE
+83. Quinshon Judkins (CLE) - RB
+84. Jakobi Meyers (LV) - WR
+85. Cooper Kupp (SEA) - WR
+86. Tyrone Tracy (NYG) - RB
+87. Matthew Golden (GB) - WR
+88. Stefon Diggs (NE) - WR Ques
+89. Jared Goff (DET) - QB
+90. Emeka Egbuka (TB) - WR
+91. Jordan Addison (MIN) - WR Sus
+92. Travis Etienne (JAX) - RB
+93. Kyler Murray (ARI) - QB
+94. Brian Robinson (SF) - RB
+95. Ricky Pearsall (SF) - WR
+96. Jaylen Warren (PIT) - RB
+97. Philadelphia Eagles (PHI) - DEF
+98. Khalil Shakir (BUF) - WR Ques
+99. Brandon Aubrey (DAL) - K
+100. Cam Skattebo (NYG) - RB
+101. Colston Loveland (CHI) - TE
+102. Jordan Mason (MIN) - RB
+103. J.K. Dobbins (DEN) - RB
+104. Justin Herbert (LAC) - QB
+105. Baltimore Ravens (BAL) - DEF
+106. Chris Godwin (TB) - WR IR
+107. Denver Broncos (DEN) - DEF
+108. Zach Charbonnet (SEA) - RB
+109. Brock Purdy (SF) - QB
+110. Jauan Jennings (SF) - WR Ques
+111. Kyle Pitts (ATL) - TE
+112. Dak Prescott (DAL) - QB
+113. Javonte Williams (DAL) - RB
+114. Dalton Kincaid (BUF) - TE
+115. Tucker Kraft (GB) - TE
+116. Nick Chubb (HOU) - RB
+117. Michael Pittman (IND) - WR
+118. Jake Bates (DET) - K
+119. Austin Ekeler (WAS) - RB
+120. C.J. Stroud (HOU) - QB
+121. Keon Coleman (BUF) - WR
+122. Pittsburgh Steelers (PIT) - DEF
+123. Jayden Reed (GB) - WR Ques
+124. Josh Downs (IND) - WR Ques
+125. Jayden Higgins (HOU) - WR
+126. Cameron Dicker (LAC) - K
+127. Buffalo Bills (BUF) - DEF
+128. Jake Ferguson (DAL) - TE
+129. Drake Maye (NE) - QB
+130. Rashid Shaheed (NO) - WR
+131. Rhamondre Stevenson (NE) - RB Ques
+132. Detroit Lions (DET) - DEF
+133. Chris Boswell (PIT) - K
+134. Minnesota Vikings (MIN) - DEF
+135. Houston Texans (HOU) - DEF
+136. Jacory Croskey-Merritt (WAS) - RB
+137. Keenan Allen (LAC) - WR
+138. Cam Little (JAX) - K
+139. Tank Bigsby (JAX) - RB
+140. Jonnu Smith (PIT) - TE Ques
+141. Jordan Love (GB) - QB
+142. Jaydon Blue (DAL) - RB
+143. Brandon Aiyuk (SF) - WR PUP
+144. Jake Elliott (PHI) - K
+145. Dallas Goedert (PHI) - TE
+146. Darnell Mooney (ATL) - WR Ques
+147. Caleb Williams (CHI) - QB
+148. Najee Harris (LAC) - RB Ques
+149. Chase McLaughlin (TB) - K
+150. J.J. McCarthy (MIN) - QB
+151. Harrison Butker (KC) - K
+152. Marvin Mims (DEN) - WR Ques
+153. Luther Burden (CHI) - WR
+154. Zach Ertz (WAS) - TE
+155. Green Bay Packers (GB) - DEF
+156. Braelon Allen (NYJ) - RB
+157. Trey Benson (ARI) - RB
+158. Christian Kirk (HOU) - WR
+159. Tyler Bass (BUF) - K
+160. Kansas City Chiefs (KC) - DEF
+161. Justin Fields (NYJ) - QB
+162. Jerome Ford (CLE) - RB
+163. Adam Thielen (MIN) - WR
+164. Younghoe Koo (ATL) - K
+165. Rashod Bateman (BAL) - WR
+166. Tyler Loop (BAL) - K
+167. Cam Ward (TEN) - QB
+168. Rachaad White (TB) - RB Ques
+169. San Francisco 49ers (SF) - DEF
+170. Washington Commanders (WAS) - DEF
+171. Hunter Henry (NE) - TE
+172. Bhayshul Tuten (JAX) - RB
+173. Tre' Harris (LAC) - WR Ques
+174. Tyjae Spears (TEN) - RB IR
+175. Ollie Gordon (MIA) - RB
+176. Arizona Cardinals (ARI) - DEF
+177. Chig Okonkwo (TEN) - TE
+178. Dylan Sampson (CLE) - RB
+179. Dont'e Thornton (LV) - WR
+180. Kareem Hunt (KC) - RB
+181. Xavier Legette (CAR) - WR
+182. Evan McPherson (CIN) - K
+183. Joshua Palmer (BUF) - WR
+184. Trevor Lawrence (JAX) - QB
+185. Michael Penix (ATL) - QB
+186. Tyler Allgeier (ATL) - RB
+187. Isaiah Likely (BAL) - TE Ques
+188. Cedric Tillman (CLE) - WR
+189. Ka'imi Fairbairn (HOU) - K
+190. Seattle Seahawks (SEA) - DEF
+191. Brenton Strange (JAX) - TE
+192. Ray Davis (BUF) - RB
+193. Hollywood Brown (KC) - WR Ques
+194. Kyle Williams (NE) - WR Ques
+195. Isaac Guerendo (SF) - RB
+196. Amari Cooper (LV) - WR
+197. Isaac TeSlaa (DET) - WR
+198. Wil Lutz (DEN) - K
+199. Matthew Stafford (LAR) - QB
+200. Daniel Carlson (LV) - K
+201. Woody Marks (HOU) - RB
+202. New England Patriots (NE) - DEF
+203. Darren Waller (MIA) - TE
+204. Tua Tagovailoa (MIA) - QB
+205. Romeo Doubs (GB) - WR
+206. DeMario Douglas (NE) - WR
+207. Elic Ayomanor (TEN) - WR
+208. Will Shipley (PHI) - RB
+209. Wan'Dale Robinson (NYG) - WR
+210. Mason Taylor (NYJ) - TE
+211. Bryce Young (CAR) - QB
+212. Rico Dowdle (CAR) - RB
+213. Pat Freiermuth (PIT) - TE
+214. Elijah Arroyo (SEA) - TE
+215. Blake Corum (LAR) - RB
+216. DeAndre Hopkins (BAL) - WR Ques
+217. Mike Gesicki (CIN) - TE Ques
+218. Jaylen Wright (MIA) - RB Doub
+219. Jack Bech (LV) - WR
+220. Jake Moody (SF) - K
+221. Will Reichard (MIN) - K
+222. Los Angeles Rams (LAR) - DEF
+223. Dallas Cowboys (DAL) - DEF
+224. New York Giants (NYG) - DEF
+225. Jaxson Dart (NYG) - QB
+226. Aaron Rodgers (PIT) - QB
+227. Jalen Coker (CAR) - WR IR
+228. Shedeur Sanders (CLE) - QB
+229. Keaton Mitchell (BAL) - RB
+230. Tory Horton (SEA) - WR Ques
+231. Sam Darnold (SEA) - QB
+232. Tyler Lockett (TEN) - WR
+233. Cade Otton (TB) - TE Ques
+234. Geno Smith (LV) - QB
+235. New York Jets (NYJ) - DEF
+236. Tampa Bay Buccaneers (TB) - DEF
+237. Tahj Brooks (CIN) - RB
+238. Los Angeles Chargers (LAC) - DEF
+239. Raheem Mostert (LV) - RB
+240. Kyle Monangai (CHI) - RB Ques
+241. DJ Giddens (IND) - RB
+242. Dalton Schultz (HOU) - TE
+243. Justice Hill (BAL) - RB
+244. Pat Bryant (DEN) - WR
+245. Roschon Johnson (CHI) - RB Ques
+246. Jalen McMillan (TB) - WR IR
+248. Quentin Johnston (LAC) - WR Ques
+250. Jason Sanders (MIA) - K IR
+251. Adonai Mitchell (IND) - WR
+253. Miles Sanders (DAL) - RB
+254. Alec Pierce (IND) - WR
+256. Anthony Richardson (IND) - QB
+258. Jalen Royals (KC) - WR Ques
+260. Jarquez Hunter (LAR) - RB
+262. Jaylin Noel (HOU) - WR
+268. Calvin Austin (PIT) - WR Ques
+270. Ja'Tavion Sanders (CAR) - TE
+271. Tennessee Titans (TEN) - DEF
+273. Dyami Brown (JAX) - WR
+275. Devin Neal (NO) - RB
+277. Michael Wilson (ARI) - WR
+279. Terrance Ferguson (LAR) - TE
+281. Russell Wilson (NYG) - QB
+282. MarShawn Lloyd (GB) - RB IR
+283. Theo Johnson (NYG) - TE
+291. Andrei Iosivas (CIN) - WR
+292. Darius Slayton (NYG) - WR
+294. Kendre Miller (NO) - RB

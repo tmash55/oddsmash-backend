@@ -1,0 +1,45 @@
+{
+  "name": "sleeper-adp-scraper",
+  "version": "1.0.0",
+  "description": "Scrape Sleeper ADP data using Puppeteer",
+  "main": "sleeper_adp_scraper.js",
+  "scripts": {
+    "start": "node sleeper_adp_scraper.js",
+    "scrape": "node sleeper_adp_scraper.js",
+    "debug": "node sleeper_adp_debug.js",
+    "match": "node match_players_to_db.js",
+    "match-db": "node match_players_to_db_connected.js",
+    "scrape-and-match": "node sleeper_adp_scraper.js && node match_players_to_db.js",
+    "scrape-and-load": "node sleeper_adp_scraper.js && node match_players_to_db_connected.js",
+    "setup-db": "node setup_database.js",
+    "test-db": "node setup_database.js --test",
+    "install-deps": "npm install",
+    "nfc-debug": "node nfc_adp_scraper_local.js",
+    "nfc-scrape": "node nfc_adp_scraper_working.js",
+    "nfc-debug-final": "node nfc_debug_final.js",
+    "consensus": "python create_consensus_adp.py",
+    "update-db-schema": "echo 'Run the SQL file: update_ranking_columns_to_decimal.sql in your database'",
+    "test-rpc": "node test_rpc_function.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "dotenv": "^16.0.3",
+    "pg": "^8.11.0",
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "keywords": [
+    "fantasy-football",
+    "adp",
+    "sleeper",
+    "web-scraping",
+    "puppeteer"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
