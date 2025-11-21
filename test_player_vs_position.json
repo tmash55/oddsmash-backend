@@ -1,0 +1,116 @@
+[
+    {
+      "get_positional_matchup_stats": {
+        "avg_stat": 15.5,
+        "max_stat": 37,
+        "min_stat": 0,
+        "avg_points": 15.5,
+        "avg_assists": 4.4,
+        "total_games": 14,
+        "avg_rebounds": 4.2,
+        "player_count": 13,
+        "recent_games": [
+          {
+            "ast": 8,
+            "pts": 33,
+            "reb": 11,
+            "date": "2025-11-23",
+            "stat": 33,
+            "minutes": 40.17,
+            "team_abbr": "LAL",
+            "player_name": "Luka Dončić"
+          },
+          {
+            "ast": 10,
+            "pts": 37,
+            "reb": 5,
+            "date": "2025-11-18",
+            "stat": 37,
+            "minutes": 34.23,
+            "team_abbr": "LAL",
+            "player_name": "Luka Dončić"
+          },
+          {
+            "ast": 2,
+            "pts": 6,
+            "reb": 8,
+            "date": "2025-11-16",
+            "stat": 6,
+            "minutes": 32.52,
+            "team_abbr": "CHI",
+            "player_name": "Kevin Huerter"
+          },
+          {
+            "ast": 3,
+            "pts": 5,
+            "reb": 6,
+            "date": "2025-11-16",
+            "stat": 5,
+            "minutes": 40.37,
+            "team_abbr": "CHI",
+            "player_name": "Isaac Okoro"
+          },
+          {
+            "ast": 7,
+            "pts": 17,
+            "reb": 4,
+            "date": "2025-11-11",
+            "stat": 17,
+            "minutes": 31.88,
+            "team_abbr": "IND",
+            "player_name": "Aaron Nesmith"
+          },
+          {
+            "ast": 7,
+            "pts": 25,
+            "reb": 2,
+            "date": "2025-11-11",
+            "stat": 25,
+            "minutes": 29.52,
+            "team_abbr": "IND",
+            "player_name": "Andrew Nembhard"
+          },
+          {
+            "ast": 3,
+            "pts": 0,
+            "reb": 0,
+            "date": "2025-11-07",
+            "stat": 0,
+            "minutes": 8.63,
+            "team_abbr": "MIN",
+            "player_name": "Joe Ingles"
+          },
+          {
+            "ast": 4,
+            "pts": 18,
+            "reb": 7,
+            "date": "2025-11-05",
+            "stat": 18,
+            "minutes": 31,
+            "team_abbr": "DET",
+            "player_name": "Ausar Thompson"
+          },
+          {
+            "ast": 4,
+            "pts": 36,
+            "reb": 2,
+            "date": "2025-11-03",
+            "stat": 36,
+            "minutes": 37.6,
+            "team_abbr": "BOS",
+            "player_name": "Jaylen Brown"
+          },
+          {
+            "ast": 5,
+            "pts": 24,
+            "reb": 6,
+            "date": "2025-11-02",
+            "stat": 24,
+            "minutes": 35.48,
+            "team_abbr": "CHA",
+            "player_name": "Kon Knueppel"
+          }
+        ]
+      }
+    }
+  ]

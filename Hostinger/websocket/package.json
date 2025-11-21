@@ -1,0 +1,16 @@
+{
+  "name": "oddsmash-websocket",
+  "version": "1.0.0",
+  "description": "WebSocket bridge for real-time odds updates",
+  "main": "odds_ws_server.js",
+  "scripts": {
+    "start": "node odds_ws_server.js",
+    "dev": "node odds_ws_server.js"
+  },
+  "dependencies": {
+    "ioredis": "^5.3.2",
+    "ws": "^8.16.0"
+  }
+}
+
+

@@ -1,0 +1,968 @@
+[
+    {
+      "get_team_rosters": {
+        "team": {
+          "players": [
+            {
+              "name": "Stephen Curry",
+              "position": "G",
+              "last_name": "Curry",
+              "player_id": 201939,
+              "first_name": "Stephen",
+              "last_5_avg": {
+                "points": 25.2,
+                "assists": 4.6,
+                "rebounds": 4
+              },
+              "season_avg": {
+                "pra": 35.6,
+                "blocks": 0.6,
+                "points": 27.9,
+                "steals": 1.3,
+                "threes": 4.7,
+                "assists": 4,
+                "minutes": 31,
+                "rebounds": 3.7
+              },
+              "games_played": 16,
+              "injury_notes": "Leg",
+              "injury_status": "questionable",
+              "jersey_number": 30,
+              "player_status": "active"
+            },
+            {
+              "name": "Draymond Green",
+              "position": "F",
+              "last_name": "Green",
+              "player_id": 203110,
+              "first_name": "Draymond",
+              "last_5_avg": {
+                "points": 9.8,
+                "assists": 7,
+                "rebounds": 7.6
+              },
+              "season_avg": {
+                "pra": 20.2,
+                "blocks": 0.9,
+                "points": 8.4,
+                "steals": 0.8,
+                "threes": 1.6,
+                "assists": 5.9,
+                "minutes": 29,
+                "rebounds": 5.9
+              },
+              "games_played": 17,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 23,
+              "player_status": "active"
+            },
+            {
+              "name": "Brandin Podziemski",
+              "position": "G",
+              "last_name": "Podziemski",
+              "player_id": 1641764,
+              "first_name": "Brandin",
+              "last_5_avg": {
+                "points": 13,
+                "assists": 2,
+                "rebounds": 4.6
+              },
+              "season_avg": {
+                "pra": 19.6,
+                "blocks": 0.3,
+                "points": 12.2,
+                "steals": 1.3,
+                "threes": 1.8,
+                "assists": 2.9,
+                "minutes": 28.1,
+                "rebounds": 4.6
+              },
+              "games_played": 20,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 2,
+              "player_status": "active"
+            },
+            {
+              "name": "Jonathan Kuminga",
+              "position": "F",
+              "last_name": "Kuminga",
+              "player_id": 1630228,
+              "first_name": "Jonathan",
+              "last_5_avg": {
+                "points": 9.6,
+                "assists": 2.4,
+                "rebounds": 6.2
+              },
+              "season_avg": {
+                "pra": 23.2,
+                "blocks": 0.3,
+                "points": 13.8,
+                "steals": 0.4,
+                "threes": 0.9,
+                "assists": 2.8,
+                "minutes": 27.7,
+                "rebounds": 6.6
+              },
+              "games_played": 13,
+              "injury_notes": "Knee - Tendinitis",
+              "injury_status": "out",
+              "jersey_number": 1,
+              "player_status": "active"
+            },
+            {
+              "name": "Moses Moody",
+              "position": "G",
+              "last_name": "Moody",
+              "player_id": 1630541,
+              "first_name": "Moses",
+              "last_5_avg": {
+                "points": 9.8,
+                "assists": 1.6,
+                "rebounds": 5
+              },
+              "season_avg": {
+                "pra": 17.1,
+                "blocks": 0.7,
+                "points": 12.2,
+                "steals": 0.9,
+                "threes": 2.6,
+                "assists": 1.5,
+                "minutes": 26,
+                "rebounds": 3.4
+              },
+              "games_played": 18,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 4,
+              "player_status": "active"
+            },
+            {
+              "name": "Al Horford",
+              "position": "FC",
+              "last_name": "Horford",
+              "player_id": 201143,
+              "first_name": "Al",
+              "last_5_avg": {
+                "points": 6.2,
+                "assists": 2.6,
+                "rebounds": 4
+              },
+              "season_avg": {
+                "pra": 11.9,
+                "blocks": 1,
+                "points": 5.8,
+                "steals": 1,
+                "threes": 1.3,
+                "assists": 1.8,
+                "minutes": 21.8,
+                "rebounds": 4.3
+              },
+              "games_played": 12,
+              "injury_notes": "Pinched Nerve",
+              "injury_status": "out",
+              "jersey_number": 20,
+              "player_status": "active"
+            },
+            {
+              "name": "Will Richard",
+              "position": "G",
+              "last_name": "Richard",
+              "player_id": 1642954,
+              "first_name": "Will",
+              "last_5_avg": {
+                "points": 7,
+                "assists": 0.8,
+                "rebounds": 3.4
+              },
+              "season_avg": {
+                "pra": 12.6,
+                "blocks": 0.1,
+                "points": 8.7,
+                "steals": 1.1,
+                "threes": 1.3,
+                "assists": 1.2,
+                "minutes": 18.3,
+                "rebounds": 2.7
+              },
+              "games_played": 18,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 3,
+              "player_status": "active"
+            },
+            {
+              "name": "Buddy Hield",
+              "position": "G",
+              "last_name": "Hield",
+              "player_id": 1627741,
+              "first_name": "Buddy",
+              "last_5_avg": {
+                "points": 8,
+                "assists": 1.4,
+                "rebounds": 3
+              },
+              "season_avg": {
+                "pra": 10.7,
+                "blocks": 0,
+                "points": 7.2,
+                "steals": 0.9,
+                "threes": 1.3,
+                "assists": 1.6,
+                "minutes": 17.6,
+                "rebounds": 2
+              },
+              "games_played": 20,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 7,
+              "player_status": "active"
+            },
+            {
+              "name": "Quinten Post",
+              "position": "C",
+              "last_name": "Post",
+              "player_id": 1642366,
+              "first_name": "Quinten",
+              "last_5_avg": {
+                "points": 9.8,
+                "assists": 2,
+                "rebounds": 4.4
+              },
+              "season_avg": {
+                "pra": 11.8,
+                "blocks": 0.6,
+                "points": 6.6,
+                "steals": 0.7,
+                "threes": 1.2,
+                "assists": 1.2,
+                "minutes": 15.9,
+                "rebounds": 4
+              },
+              "games_played": 20,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 21,
+              "player_status": "active"
+            },
+            {
+              "name": "Pat Spencer",
+              "position": "G",
+              "last_name": "Spencer",
+              "player_id": 1630311,
+              "first_name": "Pat",
+              "last_5_avg": {
+                "points": 5.8,
+                "assists": 3.6,
+                "rebounds": 2.2
+              },
+              "season_avg": {
+                "pra": 9.3,
+                "blocks": 0.1,
+                "points": 4.8,
+                "steals": 0.7,
+                "threes": 0.5,
+                "assists": 2.6,
+                "minutes": 12.6,
+                "rebounds": 1.9
+              },
+              "games_played": 12,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 61,
+              "player_status": "active"
+            },
+            {
+              "name": "Trayce Jackson-Davis",
+              "position": "F",
+              "last_name": "Jackson-Davis",
+              "player_id": 1631218,
+              "first_name": "Trayce",
+              "last_5_avg": {
+                "points": 4.6,
+                "assists": 0.6,
+                "rebounds": 5
+              },
+              "season_avg": {
+                "pra": 8.7,
+                "blocks": 0.6,
+                "points": 4.4,
+                "steals": 0.3,
+                "threes": 0,
+                "assists": 1,
+                "minutes": 12.3,
+                "rebounds": 3.3
+              },
+              "games_played": 12,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 32,
+              "player_status": "active"
+            },
+            {
+              "name": "Gary Payton II",
+              "position": "G",
+              "last_name": "Payton II",
+              "player_id": 1627780,
+              "first_name": "Gary",
+              "last_5_avg": {
+                "points": 5.2,
+                "assists": 2.8,
+                "rebounds": 3.4
+              },
+              "season_avg": {
+                "pra": 7.5,
+                "blocks": 0.3,
+                "points": 3.1,
+                "steals": 0.6,
+                "threes": 0.3,
+                "assists": 1.5,
+                "minutes": 11,
+                "rebounds": 2.8
+              },
+              "games_played": 19,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 0,
+              "player_status": "active"
+            },
+            {
+              "name": "Gui Santos",
+              "position": "F",
+              "last_name": "Santos",
+              "player_id": 1630611,
+              "first_name": "Gui",
+              "last_5_avg": {
+                "points": 4,
+                "assists": 0.6,
+                "rebounds": 2
+              },
+              "season_avg": {
+                "pra": 4.3,
+                "blocks": 0.1,
+                "points": 2.5,
+                "steals": 0.3,
+                "threes": 0.5,
+                "assists": 0.3,
+                "minutes": 7.3,
+                "rebounds": 1.5
+              },
+              "games_played": 15,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 15,
+              "player_status": "active"
+            },
+            {
+              "name": "De'Anthony Melton",
+              "position": "G",
+              "last_name": "Melton",
+              "player_id": 1629001,
+              "first_name": "De'Anthony",
+              "last_5_avg": {
+                "points": null,
+                "assists": null,
+                "rebounds": null
+              },
+              "season_avg": {
+                "pra": null,
+                "blocks": null,
+                "points": null,
+                "steals": null,
+                "threes": null,
+                "assists": null,
+                "minutes": null,
+                "rebounds": null
+              },
+              "games_played": 0,
+              "injury_notes": "Knee - Surgery",
+              "injury_status": "questionable",
+              "jersey_number": 8,
+              "player_status": "active"
+            },
+            {
+              "name": "Braxton Key",
+              "position": "F",
+              "last_name": "Key",
+              "player_id": 1630296,
+              "first_name": "Braxton",
+              "last_5_avg": {
+                "points": null,
+                "assists": null,
+                "rebounds": null
+              },
+              "season_avg": {
+                "pra": null,
+                "blocks": null,
+                "points": null,
+                "steals": null,
+                "threes": null,
+                "assists": null,
+                "minutes": null,
+                "rebounds": null
+              },
+              "games_played": 0,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 12,
+              "player_status": "active"
+            },
+            {
+              "name": "Alex Toohey",
+              "position": "F",
+              "last_name": "Toohey",
+              "player_id": 1642893,
+              "first_name": "Alex",
+              "last_5_avg": {
+                "points": null,
+                "assists": null,
+                "rebounds": null
+              },
+              "season_avg": {
+                "pra": null,
+                "blocks": null,
+                "points": null,
+                "steals": null,
+                "threes": null,
+                "assists": null,
+                "minutes": null,
+                "rebounds": null
+              },
+              "games_played": 0,
+              "injury_notes": "Knee",
+              "injury_status": "questionable",
+              "jersey_number": 22,
+              "player_status": "active"
+            },
+            {
+              "name": "Jackson Rowe",
+              "position": "F",
+              "last_name": "Rowe",
+              "player_id": 1642050,
+              "first_name": "Jackson",
+              "last_5_avg": {
+                "points": null,
+                "assists": null,
+                "rebounds": null
+              },
+              "season_avg": {
+                "pra": null,
+                "blocks": null,
+                "points": null,
+                "steals": null,
+                "threes": null,
+                "assists": null,
+                "minutes": null,
+                "rebounds": null
+              },
+              "games_played": 0,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 44,
+              "player_status": "active"
+            }
+          ],
+          "team_id": 1610612744,
+          "team_abbr": "GSW",
+          "team_name": "Golden State Warriors"
+        },
+        "opponent": {
+          "players": [
+            {
+              "name": "Luka Dončić",
+              "position": "GF",
+              "last_name": "Dončić",
+              "player_id": 1629029,
+              "first_name": "Luka",
+              "last_5_avg": {
+                "points": 35.6,
+                "assists": 9.8,
+                "rebounds": 8.2
+              },
+              "season_avg": {
+                "pra": 53.2,
+                "blocks": 0.5,
+                "points": 35.2,
+                "steals": 1.9,
+                "threes": 3.7,
+                "assists": 9.2,
+                "minutes": 37.2,
+                "rebounds": 8.8
+              },
+              "games_played": 13,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 77,
+              "player_status": "active"
+            },
+            {
+              "name": "Austin Reaves",
+              "position": "G",
+              "last_name": "Reaves",
+              "player_id": 1630559,
+              "first_name": "Austin",
+              "last_5_avg": {
+                "points": 27,
+                "assists": 4.6,
+                "rebounds": 6.8
+              },
+              "season_avg": {
+                "pra": 40.6,
+                "blocks": 0.1,
+                "points": 27.9,
+                "steals": 1.4,
+                "threes": 2.4,
+                "assists": 7,
+                "minutes": 36.3,
+                "rebounds": 5.7
+              },
+              "games_played": 14,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 15,
+              "player_status": "active"
+            },
+            {
+              "name": "Rui Hachimura",
+              "position": "F",
+              "last_name": "Hachimura",
+              "player_id": 1629060,
+              "first_name": "Rui",
+              "last_5_avg": {
+                "points": 11.8,
+                "assists": 0.4,
+                "rebounds": 4.4
+              },
+              "season_avg": {
+                "pra": 19.8,
+                "blocks": 0.3,
+                "points": 14.9,
+                "steals": 0.6,
+                "threes": 1.8,
+                "assists": 1.1,
+                "minutes": 33.5,
+                "rebounds": 3.9
+              },
+              "games_played": 16,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 28,
+              "player_status": "active"
+            },
+            {
+              "name": "LeBron James",
+              "position": "F",
+              "last_name": "James",
+              "player_id": 2544,
+              "first_name": "LeBron",
+              "last_5_avg": {
+                "points": 17.7,
+                "assists": 8.7,
+                "rebounds": 5
+              },
+              "season_avg": {
+                "pra": 31.3,
+                "blocks": 0.3,
+                "points": 17.7,
+                "steals": 1,
+                "threes": 1.3,
+                "assists": 8.7,
+                "minutes": 32.1,
+                "rebounds": 5
+              },
+              "games_played": 3,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 23,
+              "player_status": "active"
+            },
+            {
+              "name": "Deandre Ayton",
+              "position": "C",
+              "last_name": "Ayton",
+              "player_id": 1629028,
+              "first_name": "Deandre",
+              "last_5_avg": {
+                "points": 13.6,
+                "assists": 0.8,
+                "rebounds": 9.6
+              },
+              "season_avg": {
+                "pra": 24.8,
+                "blocks": 0.9,
+                "points": 15.5,
+                "steals": 0.7,
+                "threes": 0,
+                "assists": 0.9,
+                "minutes": 29.2,
+                "rebounds": 8.4
+              },
+              "games_played": 15,
+              "injury_notes": "Knee - Bruise",
+              "injury_status": "questionable",
+              "jersey_number": 5,
+              "player_status": "active"
+            },
+            {
+              "name": "Jake LaRavia",
+              "position": "F",
+              "last_name": "LaRavia",
+              "player_id": 1631222,
+              "first_name": "Jake",
+              "last_5_avg": {
+                "points": 7,
+                "assists": 1,
+                "rebounds": 3
+              },
+              "season_avg": {
+                "pra": 16.1,
+                "blocks": 0.3,
+                "points": 9.9,
+                "steals": 1.4,
+                "threes": 1.1,
+                "assists": 2.2,
+                "minutes": 27,
+                "rebounds": 4.1
+              },
+              "games_played": 17,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 12,
+              "player_status": "active"
+            },
+            {
+              "name": "Marcus Smart",
+              "position": "G",
+              "last_name": "Smart",
+              "player_id": 203935,
+              "first_name": "Marcus",
+              "last_5_avg": {
+                "points": 8,
+                "assists": 1.8,
+                "rebounds": 2.4
+              },
+              "season_avg": {
+                "pra": 14.5,
+                "blocks": 0.3,
+                "points": 9.3,
+                "steals": 1.8,
+                "threes": 1.1,
+                "assists": 2.9,
+                "minutes": 26.8,
+                "rebounds": 2.3
+              },
+              "games_played": 14,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 36,
+              "player_status": "active"
+            },
+            {
+              "name": "Gabe Vincent",
+              "position": "G",
+              "last_name": "Vincent",
+              "player_id": 1629216,
+              "first_name": "Gabe",
+              "last_5_avg": {
+                "points": 3.4,
+                "assists": 1.4,
+                "rebounds": 0.8
+              },
+              "season_avg": {
+                "pra": 5.3,
+                "blocks": 0,
+                "points": 3.3,
+                "steals": 0.7,
+                "threes": 0.8,
+                "assists": 1.3,
+                "minutes": 21,
+                "rebounds": 0.7
+              },
+              "games_played": 6,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 7,
+              "player_status": "active"
+            },
+            {
+              "name": "Jarred Vanderbilt",
+              "position": "F",
+              "last_name": "Vanderbilt",
+              "player_id": 1629020,
+              "first_name": "Jarred",
+              "last_5_avg": {
+                "points": 4.2,
+                "assists": 1.4,
+                "rebounds": 6.2
+              },
+              "season_avg": {
+                "pra": 11.6,
+                "blocks": 0.4,
+                "points": 4.6,
+                "steals": 1,
+                "threes": 0.3,
+                "assists": 1.5,
+                "minutes": 18.4,
+                "rebounds": 5.6
+              },
+              "games_played": 14,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 2,
+              "player_status": "active"
+            },
+            {
+              "name": "Jaxson Hayes",
+              "position": "FC",
+              "last_name": "Hayes",
+              "player_id": 1629637,
+              "first_name": "Jaxson",
+              "last_5_avg": {
+                "points": 6.6,
+                "assists": 1.2,
+                "rebounds": 4
+              },
+              "season_avg": {
+                "pra": 10.8,
+                "blocks": 0.4,
+                "points": 5.5,
+                "steals": 0.4,
+                "threes": 0.1,
+                "assists": 1.2,
+                "minutes": 17.7,
+                "rebounds": 4.1
+              },
+              "games_played": 14,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 11,
+              "player_status": "active"
+            },
+            {
+              "name": "Dalton Knecht",
+              "position": "F",
+              "last_name": "Knecht",
+              "player_id": 1642261,
+              "first_name": "Dalton",
+              "last_5_avg": {
+                "points": 6,
+                "assists": 0.4,
+                "rebounds": 1.8
+              },
+              "season_avg": {
+                "pra": 9.2,
+                "blocks": 0.4,
+                "points": 6.6,
+                "steals": 0.5,
+                "threes": 1,
+                "assists": 0.5,
+                "minutes": 16.7,
+                "rebounds": 2.1
+              },
+              "games_played": 15,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 4,
+              "player_status": "active"
+            },
+            {
+              "name": "Nick Smith Jr.",
+              "position": "G",
+              "last_name": "Smith Jr.",
+              "player_id": 1641733,
+              "first_name": "Nick",
+              "last_5_avg": {
+                "points": 8,
+                "assists": 2,
+                "rebounds": 0.6
+              },
+              "season_avg": {
+                "pra": 10.2,
+                "blocks": 0.2,
+                "points": 7,
+                "steals": 0.5,
+                "threes": 1.3,
+                "assists": 2.2,
+                "minutes": 15,
+                "rebounds": 1
+              },
+              "games_played": 6,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 20,
+              "player_status": "active"
+            },
+            {
+              "name": "Maxi Kleber",
+              "position": "F",
+              "last_name": "Kleber",
+              "player_id": 1628467,
+              "first_name": "Maxi",
+              "last_5_avg": {
+                "points": 2,
+                "assists": 0.6,
+                "rebounds": 2.2
+              },
+              "season_avg": {
+                "pra": 4.7,
+                "blocks": 0.5,
+                "points": 1.8,
+                "steals": 0.2,
+                "threes": 0.3,
+                "assists": 0.7,
+                "minutes": 13,
+                "rebounds": 2.2
+              },
+              "games_played": 6,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 14,
+              "player_status": "active"
+            },
+            {
+              "name": "Bronny James",
+              "position": "G",
+              "last_name": "James",
+              "player_id": 1642355,
+              "first_name": "Bronny",
+              "last_5_avg": {
+                "points": 2.4,
+                "assists": 1.6,
+                "rebounds": 0.8
+              },
+              "season_avg": {
+                "pra": 4.5,
+                "blocks": 0.1,
+                "points": 1.9,
+                "steals": 0.7,
+                "threes": 0.3,
+                "assists": 1.7,
+                "minutes": 10.2,
+                "rebounds": 0.8
+              },
+              "games_played": 11,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 9,
+              "player_status": "active"
+            },
+            {
+              "name": "Chris Mañon",
+              "position": "G",
+              "last_name": "Mañon",
+              "player_id": 1643024,
+              "first_name": "Chris",
+              "last_5_avg": {
+                "points": 0,
+                "assists": 0,
+                "rebounds": 1
+              },
+              "season_avg": {
+                "pra": 1,
+                "blocks": 0.5,
+                "points": 0,
+                "steals": 0,
+                "threes": 0,
+                "assists": 0,
+                "minutes": 3.5,
+                "rebounds": 1
+              },
+              "games_played": 2,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 30,
+              "player_status": "active"
+            },
+            {
+              "name": "Christian Koloko",
+              "position": "C",
+              "last_name": "Koloko",
+              "player_id": 1631132,
+              "first_name": "Christian",
+              "last_5_avg": {
+                "points": 0,
+                "assists": 0,
+                "rebounds": 0.5
+              },
+              "season_avg": {
+                "pra": 0.5,
+                "blocks": 0,
+                "points": 0,
+                "steals": 0,
+                "threes": 0,
+                "assists": 0,
+                "minutes": 3.2,
+                "rebounds": 0.5
+              },
+              "games_played": 2,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 10,
+              "player_status": "active"
+            },
+            {
+              "name": "Adou Thiero",
+              "position": "G",
+              "last_name": "Thiero",
+              "player_id": 1642876,
+              "first_name": "Adou",
+              "last_5_avg": {
+                "points": 2,
+                "assists": 0,
+                "rebounds": 0.3
+              },
+              "season_avg": {
+                "pra": 2.3,
+                "blocks": 0,
+                "points": 2,
+                "steals": 0,
+                "threes": 0,
+                "assists": 0,
+                "minutes": 3.1,
+                "rebounds": 0.3
+              },
+              "games_played": 3,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 1,
+              "player_status": "active"
+            },
+            {
+              "name": "Alex Len",
+              "position": "C",
+              "last_name": "Len",
+              "player_id": 203458,
+              "first_name": "Alex",
+              "last_5_avg": {
+                "points": null,
+                "assists": null,
+                "rebounds": null
+              },
+              "season_avg": {
+                "pra": null,
+                "blocks": null,
+                "points": null,
+                "steals": null,
+                "threes": null,
+                "assists": null,
+                "minutes": null,
+                "rebounds": null
+              },
+              "games_played": 0,
+              "injury_notes": null,
+              "injury_status": "available",
+              "jersey_number": 27,
+              "player_status": "active"
+            }
+          ],
+          "team_id": 1610612747,
+          "team_abbr": "LAL",
+          "team_name": "Los Angeles Lakers"
+        }
+      }
+    }
+  ]
+
+
+  

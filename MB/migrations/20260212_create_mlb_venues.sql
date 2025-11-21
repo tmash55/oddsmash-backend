@@ -1,0 +1,38 @@
+create table if not exists public.mlb_venues (
+    venue_id integer primary key,
+    name text not null,
+    source_link text,
+    active boolean,
+    season integer,
+    address1 text,
+    address2 text,
+    city text,
+    state text,
+    state_abbrev text,
+    postal_code text,
+    country text,
+    latitude double precision,
+    longitude double precision,
+    azimuth_angle double precision,
+    elevation integer,
+    phone text,
+    timezone_id text,
+    timezone_abbr text,
+    timezone_offset integer,
+    timezone_offset_game_time integer,
+    capacity integer,
+    turf_type text,
+    roof_type text,
+    left_line integer,
+    left_field integer,
+    left_center integer,
+    center_field integer,
+    right_center integer,
+    right_field integer,
+    right_line integer,
+    created_at timestamp with time zone not null default now(),
+    updated_at timestamp with time zone not null default now()
+);
+
+create index if not exists idx_mlb_venues_city on public.mlb_venues (city);
+create index if not exists idx_mlb_venues_active on public.mlb_venues (active);

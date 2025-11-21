@@ -1,6 +1,32 @@
 {
+  "name": "oddsmash-backend",
+  "version": "1.0.0",
+  "type": "module",
+
+  "scripts": {
+    "cleanup:nba": "tsx Hostinger/cleanup_nba_upstash.ts",
+    "cleanup:nfl": "tsx Hostinger/cleanup_nfl_for_worker.ts",
+    "cleanup:nfl:full": "tsx Hostinger/cleanup_nfl_props.ts",
+    "cleanup:ev": "tsx Hostinger/cleanup_all_ev_keys.ts",
+    "cleanup:best-odds": "tsx Hostinger/cleanup_best_odds.ts",
+    "cleanup:nba:best-odds": "tsx Hostinger/cleanup_nba_best_odds.ts",
+    "cleanup:nfl:best-odds": "tsx Hostinger/cleanup_nfl_best_odds.ts",
+    "cleanup:nhl:best-odds": "tsx Hostinger/cleanup_nhl_best_odds.ts",
+    "cleanup:ncaaf:best-odds": "tsx Hostinger/cleanup_ncaaf_best_odds.ts",
+    "cleanup:ncaab:best-odds": "tsx Hostinger/cleanup_ncaab_best_odds.ts",
+    "check:nfl": "tsx Hostinger/check_nfl_cleanup.ts",    
+    "check:best-odds-orphans": "tsx Hostinger/check_best_odds_orphans.ts",    
+    "check:special-markets": "tsx Hostinger/check_special_markets.ts",
+    "check:best-odds-key": "tsx Hostinger/check_best_odds_key.ts"
+
+  },
   "dependencies": {
     "@supabase/supabase-js": "^2.53.0",
+    "@upstash/redis": "^1.34.3",
     "puppeteer": "^24.15.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
   }
 }
